@@ -48,6 +48,8 @@ Some features of DMPTool are accessible without logging in. Watch this short vid
 
 [Copy of Transcript](https://uab.box.com/s/7wd5sbyoflblw8nyk28uza8bs1vfmxpn)
 
+> Since this video was recorded, the figures it quotes (over a thousand public plans, almost 400 participating institutions) have probably changed. Check the live site for current numbers. DMPTool has also added templates for the 2026 NSF and NIH formats, so the funder list now includes them.
+
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Activity
@@ -65,6 +67,10 @@ One can log into the DMPTool using their SSO or by setting up an individual acco
   <iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/1082912/sp/108291200/embedIframeJs/uiconf_id/44912111/partner_id/1082912?iframeembed=true&playerId=kaltura_player&entry_id=1_m2rrd01y&flashvars[localizationCode]=en&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=1_4iqrcmfx" width="400" height="285" allowfullscreen webkitallowfullscreen mozAllowFullScreen allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-downloads allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="DMPTool Logged in Tutorial"></iframe>
 
   [Copy of transcript](https://uab.box.com/s/btqw24dup8michmsqvoxc24helicrso9)
+
+> This video was recorded in September 2023 and shows the NIH template that was current then. NIH's simplified format applies to due dates on or after May 25, 2026. DMPTool lists the 2026 NIH template first when you choose NIH as the funder, and keeps the 2023 version for earlier due dates ([DMPTool announcement, April 24, 2026](https://blog.dmptool.org/2026/04/24/updated-nih-data-management-and-sharing-plan-now-available-in-the-dmp-tool/)). Choose the template that matches your due date.
+>
+> DMPTool now also has NSF templates that mirror the Research.gov form ([announcement, May 15, 2026](https://blog.dmptool.org/2026/05/15/new-nsf-templates-mirrors-of-the-research-gov-webform-now-available/)). A DMPTool plan is not submitted to the funder. For NSF, the researcher copies the answers into the Research.gov form. Registering a plan with a DMP ID does not submit it either.
 
 The highest level of access available is granted to the site administrator at your institution who may be someone in the library or in a different research support unit. The capabilities available at the admin level include:
 

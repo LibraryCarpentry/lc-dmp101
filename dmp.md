@@ -36,6 +36,8 @@ The National Center for Data Services (part of the Network of the National Libra
 
 >Data management plans are often required by grant funding agencies, such as the National Science Foundation (NSF) or National Institute of Health (NIH), and are ~2-page documents submitted as part of a grant application process.”
 
+The format varies by funder and has changed recently. The quotation above describes the traditional two-page document. Since April 2026, NSF applicants complete the plan as a form in Research.gov. NIH has used a structured format for due dates on or after May 25, 2026. A DMP is better thought of as a set of decisions about the data, written in whatever format the funder requires, and revised during the award.
+
 
 A data management plan, sometimes also called a data management and sharing plan, is generally written by a researcher as part of the planning process before embarking on a project. Spending the time writing a DMP itself can clarify how to carry out data management tasks throughout the entire research data lifecycle. The process also creates a document that can be shared with lab staff or referenced as needed. DMPs are considered a living document and should be updated as circumstances inevitably change through the course of a research project.
 

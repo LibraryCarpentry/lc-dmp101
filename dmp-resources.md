@@ -21,13 +21,27 @@ exercises: 10
 As librarians, we use a variety of resources to answer researchers’ questions, such as library databases like ERIC or PsycInfo, or reference sources like Credo. When answering data management plan questions, you will use a new set of resources. In this lesson, we will introduce you to places to find data management planning information to answer common researcher questions.
 
 ## Funder Requirements
-Funders are increasingly including DMPs in their requirements for grant applications. Due to the 2022 Ensuring Free, Immediate, and Equitable Access to Federally Funded Research memo, colloquially known as the “[Nelson Memo](https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/08/08-2022-OSTP-Public-Access-Memo.pdf)”, all federal granting agencies in the US are required to establish data sharing policies. When assisting a researcher writing a DMP for a grant application, the first step is to get a handle on the funder’s requirements for the plan.
+Funders are increasingly including DMPs in their requirements for grant applications. Due to the 2022 Ensuring Free, Immediate, and Equitable Access to Federally Funded Research memo, colloquially known as the “[Nelson Memo](https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/08/08-2022-OSTP-Public-Access-Memo.pdf)”, federal agencies in the US were directed to update their public-access policies, and what a researcher must do now depends on the agency policy, the funding announcement, and the award terms. When assisting a researcher writing a DMP for a grant application, the first step is to get a handle on the funder’s requirements for the plan.
+
+::: callout
+
+## What changed in 2026
+
+Federal requirements for plans changed during 2026. Check the date on any page you rely on, because older pages may still describe the two-page PDF.
+
+- **NSF.** The base guide is still PAPPG 24-1, and [Policy Notice NSF 26-202](https://www.nsf.gov/policies/document/pappg24-1-supplement-2) (January 22, 2026) supplements it. For proposals submitted on or after April 27, 2026, the plan is completed in a tool in Research.gov, not uploaded as a PDF. The notice also requires sharing the data that support NSF-funded publications at the time of publication. NSF's [FAQ on the tool](https://www.nsf.gov/policies/document/faq-data-management-sharing-plan-dmsp-tool-researchgov) (NSF 27-012, December 2026) explains the fields: up to four data categories, each with eight fields. Some fields have no predefined options by design, and applicants use "Add New". Individual directorates and solicitations may add their own requirements.
+- **NIH.** A simplified, structured plan format applies to due dates on or after May 25, 2026 ([NOT-OD-26-046](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-046.html)). [NOT-OD-26-100](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-100.html) explains how pending and active awards transition. From October 1, 2026, changes to an approved plan are reported in the RPPR. Career development (K) awards were exempted from the plan requirement on October 5, 2026 ([NOT-OD-26-120](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-120.html)).
+- **NIH public access is a separate policy.** The 2024 NIH Public Access Policy took effect on July 1, 2025 ([NOT-OD-25-101](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-101.html)). It covers journal manuscripts. The data management and sharing policy covers data. One does not replace the other.
+
+:::
 
 Here are some places to check for funder requirements:
 
 1. **The funding announcement.** Most grant programs create an announcement, which may be called by any of a number of acronyms such as a “CFP” (call for proposals) or “NOFO” (Notice of funding opportunity) to publicize their funding opportunity. After navigating to the funding announcement, you can scan through the associated links to look for information on their data management plan requirements. Below, you can see the information provided in a National Institutes of Health Notice of Funding Opportunity:\
 ![](fig/Copy of NIH NOFO DMP info.PNG){alt="NIH NOFO DMP info.png"}\
 In case the funding announcement does not have the information you need, proceed to the other items on this list.
+
+(The screenshot above shows a funding announcement from before the 2026 format changes. Check the current announcement for the current requirements.)
 
 
 1. **Funder application instructions or website.** Large funders will have a website set up to help researchers through the application process. Looking through the documentation can help you understand their requirements for data management plans. This example from the NIH application instructions redirects you to [sharing.nih.gov](https://sharing.nih.gov/), their website specifically for data sharing: ![](fig/Copy of NIH application instructions.PNG){alt="NIH application instructions.PNG"}
@@ -41,6 +55,8 @@ In case the funding announcement does not have the information you need, proceed
 ## Example DMPs
 
 After locating the funder requirements, researchers may find it useful to see an example DMP written by others as part of their application to the same program or funding agency.
+
+Many published example plans were written for the earlier formats, such as a narrative of about two pages. They still show good practice, but they do not show the current NSF and NIH forms. Check the date of the example before you use it.
 
 Here are some places to check when looking for example DMPs:
 
