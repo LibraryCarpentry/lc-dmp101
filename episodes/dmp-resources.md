@@ -100,6 +100,14 @@ Publishers requiring data deposit before article publication will also require a
 
 According to the [NNLM data glossary](https://www.nnlm.gov/guides/data-glossary/data-standards), a data standard is “a type of standard, which is an agreed upon approach to allow for consistent measurement, qualification or exchange of an object, process, or unit of information. [...] Data standards refer to methods of organizing, documenting, and formatting data in order to aid in data aggregation, sharing and reuse.”
 
+::: callout
+
+## Two analogies for learners
+
+Citation styles (APA, Chicago, MLA) label the same information differently. A person can translate between them, but a machine can confuse title, author, and journal unless each is clearly tagged. That tagging is metadata. Date formats work the same way: month-day-year and YYYYMMDD mean the same date, but only if the format is documented.
+
+:::
+
 Data standards help to promote the FAIR principles. By using a data standard when creating and describing their data, researchers make their data easier to discover and reuse. For instance, if you use a standardized survey instrument when collecting data, your data can be easily compared and combined with the results of other researchers using the same instrument.
 
 Some of the most common data management questions data librarians receive revolve around standards. Many researchers, even if they support the principles of open science, are not trained to find and utilize data standards. Often, they are not thinking about their process from the point of view of data reuse. For librarians, data standards present an opportunity for us to educate researchers.
