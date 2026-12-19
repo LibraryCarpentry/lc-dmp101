@@ -38,6 +38,16 @@ In case the funding announcement does not have the information you need, proceed
 
 1. **Contact the funder.** If you are still not sure about what guidance to follow, consider reaching out to the research office contact in the funding announcement.
 
+## Funder requirements outside the US
+
+The funders in this lesson are mostly American, but the same questions apply elsewhere: when is a plan due, what must it cover, and what limits on sharing are allowed? These examples were current in December 2026. Check each page before you rely on it.
+
+- **European Union.** Horizon Europe expects a data management plan for projects that generate or reuse data. The plan is due by month six of the project and is updated as the project evolves. See the [Horizon Europe Programme Guide](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/guidance/programme-guide_horizon_en.pdf).
+- **United Kingdom.** The [UKRI research data policy](https://www.ukri.org/publications/uk-research-and-innovation-research-data-policy/ukri-research-data-policy/), published in October 2026, applies to funding opportunities launched on or after 1 April 2027. Applicants will normally give an outline of how they plan to manage and share data, and a full plan follows within six months of the award start.
+- **Canada.** The [Tri-Agency Research Data Management Policy](https://science.gc.ca/site/science/en/interagency-research-funding/policies-and-guidelines/research-data-management/tri-agency-research-data-management-policy) describes Canadian expectations for data management plans. Check the policy page and the funding opportunity to see which ones require a plan.
+- **Australia.** Charles Sturt University's [research data management guide](https://libguides.csu.edu.au/rdm) is one example of a library guide written for Australian researchers.
+- **Personal data.** Rules differ by country. The EU's [General Data Protection Regulation (GDPR)](https://commission.europa.eu/law/law-topic/data-protection_en) and South Africa's [Protection of Personal Information Act (POPIA)](https://popia.co.za/) both affect what researchers can share. The Academy of Science of South Africa publishes a voluntary [POPIA compliance framework for research](https://www.assaf.org.za/popia/).
+
 ## Example DMPs
 
 After locating the funder requirements, researchers may find it useful to see an example DMP written by others as part of their application to the same program or funding agency.
@@ -120,7 +130,7 @@ If working backwards isn't possible, here are some resources to find data standa
 - Research data alliance [metadata standards catalog](https://rdamsc.bath.ac.uk/)
 - [Fairsharing](https://fairsharing.org/) has a registry of standards
 - [Bioportal Ontologies](https://bioportal.bioontology.org/) catalogs ontologies, with a biomedical focus
-- [DCC guide to disciplinary metadata standards](https://www.dcc.ac.uk/guidance/standards/metadata) catalogs standards, tools, and use cases by subject area
+- The UK-based Digital Curation Centre's [guide to disciplinary metadata standards](https://www.dcc.ac.uk/guidance/standards/metadata) catalogs standards, tools, and use cases by subject area
 
 ## Quiz
 

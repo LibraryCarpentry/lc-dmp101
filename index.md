@@ -14,3 +14,11 @@ After attending the training, participants will be able to:
 -   Find DMP resources
 -   Answer research DMP questions
 -   Determine data services to integrate into workflows
+
+::: callout
+
+## A note on scope
+
+Most requirements named in this lesson come from US funders and US policy. The practices behind them (planning, documenting, sharing, and preserving data) apply in any country. Where the lesson names a US rule, look for the equivalent at your own funders and institution. Episode 2 gives a few non-US examples.
+
+:::
