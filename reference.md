@@ -27,6 +27,40 @@ Tenopir, C., Hughes, D., Allard, S., Frame, M., Birch, B., Baird, L., Sandusky, 
 
 Yoon, A., & Schultz, T. (2017). Research Data Management Services in Academic Libraries in the US: A Content Analysis of Libraries’ Websites. College & Research Libraries. https://doi.org/10.5860/crl.78.7.920
 
+## Glossary
+
+Terms are defined as this lesson uses them.
+
+**DMP / DMSP.** Data management plan, or data management and sharing plan. A description of how research data will be collected, documented, stored, shared, and preserved. NSF and NIH use the longer name.
+
+**FAIR.** Findable, Accessible, Interoperable, and Reusable. A set of principles for making data easy to find and use.
+
+**Metadata.** Information that describes data, such as title, author, date, and format. Labeling each piece of information clearly lets a machine tell a title from an author.
+
+**Data standard.** An agreed way to organize, describe, or format data so that datasets can be compared and combined.
+
+**Controlled vocabulary.** A fixed list of terms for a field, which keeps the wording consistent across a dataset.
+
+**Repository.** A service that stores data and makes it available, often with a persistent identifier such as a DOI.
+
+**DOI.** Digital Object Identifier. A persistent link to a dataset, article, or other research output.
+
+**Embargo.** A period during which a publication or dataset is held back from public access.
+
+**README.** A plain text file that explains what a dataset contains, how it is organized, and how to use it.
+
+**PII.** Personally identifiable information, such as names or other details that point to a person.
+
+**IRB.** Institutional review board. A committee that reviews research involving human participants.
+
+**NOFO.** Notice of funding opportunity. The announcement of a grant program, which states its requirements.
+
+**RPPR.** Research Performance Progress Report. The progress report NIH awardees submit, which now also carries changes to an approved data management and sharing plan.
+
+**SPARC.** The Scholarly Publishing and Academic Resources Coalition, which tracks funder public-access policies.
+
+**ICPSR.** The Inter-university Consortium for Political and Social Research, a data archive for social science.
+
 ## Further Reading and Resources
 
 ### Episode 1
@@ -47,6 +81,7 @@ Yoon, A., & Schultz, T. (2017). Research Data Management Services in Academic Li
 
 ### Episode 3
 
+- [Cornell Data Services: Writing READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/)
 - [Carlson, Jake, "The Data Curation Profiles Toolkit: Interview Worksheet" (2010). Data Curation Profiles Toolkit. Paper 3.](http://dx.doi.org/10.5703/1288284315652)
 - [Open file formats](https://opendatahandbook.org/guide/en/appendices/file-formats/)
 
@@ -60,6 +95,8 @@ Yoon, A., & Schultz, T. (2017). Research Data Management Services in Academic Li
 
 ### Episode 5
 
+- Bauder, J. (Ed.). *Teaching Research Data Management*. ALA Editions. ISBN 9780838937976. Chapter 5, "Data Literacy on Demand" by Boehme, Adams, and Benzig, offers groupings that can structure sessions for researchers.
+- [Carlson, J., Fosmire, M., Miller, C. C., & Nelson, M. S. (2011). Determining data information literacy needs: A study of students and research faculty. *portal: Libraries and the Academy*, 11(2).](https://dx.doi.org/10.1353/pla.2011.0022) Describes twelve core competencies for data information literacy.
 - [Policy Readiness Checklist for Librarians](https://osf.io/4e6wd)
 
 
